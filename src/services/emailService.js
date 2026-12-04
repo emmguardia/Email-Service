@@ -150,6 +150,13 @@ class EmailService {
     };
     if (replyTo) mailOptions.replyTo = replyTo;
 
+    const copy = config.bccCopies[project];
+    const bcc = copy && copy.templates.includes(templateId)
+      && copy.address.toLowerCase() !== toEmail.toLowerCase()
+      ? copy.address
+      : null;
+    if (bcc) mailOptions.bcc = bcc;
+
     const builtAttachments = this._buildAttachments(attachments);
     if (builtAttachments) mailOptions.attachments = builtAttachments;
 
@@ -171,6 +178,7 @@ class EmailService {
             to_domain: toDomain,
             from_email: sanitizeEmail(fromEmail),
             message_id: info.messageId,
+            bcc: Boolean(bcc),
             attempts: attempt + 1,
             duration_seconds: durationSeconds,
           },

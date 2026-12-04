@@ -103,5 +103,14 @@ export const config = {
     'club-quisine': ['contact', 'contact-sent'],
     valoria: ['verify-email'],
   },
+  // Copie cachée automatique des mails d'un projet (clients et boutique).
+  // Seuls les templates listés sont copiés : jamais forgot-password, dont le
+  // lien permettrait de prendre la main sur le compte du client.
+  bccCopies: {
+    'clos-de-la-reine': {
+      address: 'joanneromaino@gmail.com',
+      templates: ['contact', 'contact-sent', 'new-order', 'order-confirmation', 'order-validated', 'invoice'],
+    },
+  },
   templatesDir: process.env.TEMPLATES_DIR || '/app/templates',
 };
