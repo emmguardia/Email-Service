@@ -1,0 +1,85 @@
+<!-- EMAIL_SUBJECT: Message bien reçu - Cyris -->
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Message bien reçu - Cyris</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
+            line-height: 1.6;
+            color: #13253C;
+            background-color: #F3EEE5;
+            padding: 20px 0;
+        }
+        .email-wrapper {
+            max-width: 600px;
+            margin: 0 auto;
+            background-color: #ffffff;
+            border-radius: 16px;
+            overflow: hidden;
+            border: 1px solid #EAE2D4;
+        }
+        .header { background-color: #13253C; padding: 28px 30px; }
+        .brand { font-family: 'EB Garamond', Garamond, Georgia, serif; font-size: 22px; color: #ffffff; }
+        .brand-accent { color: #EAA440; }
+        .content { padding: 32px 30px; }
+        .greeting { font-size: 17px; font-weight: 700; color: #13253C; margin-bottom: 16px; }
+        .text { font-size: 15px; color: #2E4462; margin-bottom: 16px; }
+        .recap {
+            background-color: #F3EEE5;
+            border-left: 4px solid #EAA440;
+            border-radius: 8px;
+            padding: 16px 20px;
+            margin: 24px 0;
+            font-size: 14px;
+            color: #2E4462;
+        }
+        .recap strong { color: #13253C; }
+        .footer {
+            background-color: #F3EEE5;
+            padding: 18px 30px;
+            text-align: center;
+            border-top: 1px solid #EAE2D4;
+            font-size: 12px;
+            color: #55657C;
+        }
+        .footer a { color: #8A4F0A; text-decoration: none; font-weight: 700; }
+        @media only screen and (max-width: 600px) {
+            .email-wrapper { margin: 0 10px; border-radius: 10px; }
+            .content { padding: 24px 20px; }
+        }
+    </style>
+</head>
+<body>
+    <div class="email-wrapper">
+        <div class="header">
+            <div class="brand"><span class="brand-accent">Cy</span>ris</div>
+        </div>
+
+        <div class="content">
+            <p class="greeting">Bonjour {{ to_name }},</p>
+
+            <p class="text">
+                Nous avons bien reçu votre message et nous vous répondrons dès que possible,
+                directement à cette adresse.
+            </p>
+
+            <div class="recap">
+                <strong>Sujet :</strong> {{ subject }}
+            </div>
+
+            <p class="text">
+                À bientôt,<br>
+                Le bureau de Cyris
+            </p>
+        </div>
+
+        <div class="footer">
+            Cyris, Guardia Cybersecurity School, 50 rue de Marseille, 69007 Lyon
+        </div>
+    </div>
+</body>
+</html>

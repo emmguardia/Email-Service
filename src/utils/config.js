@@ -30,6 +30,7 @@ const PROJECT_DEFAULT_DISPLAY_NAMES = {
   'guardia-crise': 'Crise Cyber · Guardia',
   'club-quisine': 'Club Quisine',
   valoria: 'Valoria',
+  cyris: 'Cyris',
 };
 
 function readDisplayName(projectUpper, fallback) {
@@ -40,7 +41,7 @@ function readDisplayName(projectUpper, fallback) {
   return value;
 }
 
-const allowedProjects = ['laurence', 'enzo', 'clos-de-la-reine', 'edusport-connect', 'guardia-crise', 'club-quisine', 'valoria'];
+const allowedProjects = ['laurence', 'enzo', 'clos-de-la-reine', 'edusport-connect', 'guardia-crise', 'club-quisine', 'valoria', 'cyris'];
 
 const fromDisplayNames = Object.fromEntries(
   allowedProjects.map(p => [
@@ -102,6 +103,7 @@ export const config = {
     'guardia-crise': ['verify-email', 'reset-password'],
     'club-quisine': ['contact', 'contact-sent'],
     valoria: ['verify-email'],
+    cyris: ['contact', 'contact-sent'],
   },
   // Copie cachée automatique des mails d'un projet (clients et boutique).
   // Seuls les templates listés sont copiés : jamais forgot-password, dont le
