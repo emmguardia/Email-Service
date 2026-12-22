@@ -46,6 +46,9 @@
     "pnpm": ">=10"
   },
   "pnpm": {
+    "overrides": {
+      "domutils": "^4.1.0"
+    },
     "auditConfig": {
       "ignoreGhsas": []
     }
