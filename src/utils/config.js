@@ -26,7 +26,6 @@ const PROJECT_DEFAULT_DISPLAY_NAMES = {
   laurence: 'Domaine des Rêves Bleus',
   enzo: 'Enzo',
   'clos-de-la-reine': 'Clos de la Reine',
-  'edusport-connect': 'ÉduSport Connect',
   'guardia-crise': 'Crise Cyber · Guardia',
   'club-quisine': 'Club Quisine',
   valoria: 'Valoria',
@@ -41,7 +40,7 @@ function readDisplayName(projectUpper, fallback) {
   return value;
 }
 
-const allowedProjects = ['laurence', 'enzo', 'clos-de-la-reine', 'edusport-connect', 'guardia-crise', 'club-quisine', 'valoria', 'cyris'];
+const allowedProjects = ['laurence', 'enzo', 'clos-de-la-reine', 'guardia-crise', 'club-quisine', 'valoria', 'cyris'];
 
 const fromDisplayNames = Object.fromEntries(
   allowedProjects.map(p => [
@@ -99,7 +98,6 @@ export const config = {
     laurence: ['forgot-password', 'order-confirmation', 'contact', 'contact-sent', 'new-order'],
     enzo: ['contact', 'admin-notification', 'zenix-app-notification'],
     'clos-de-la-reine': ['contact', 'contact-sent', 'order-confirmation', 'new-order', 'order-validated', 'forgot-password', 'invoice'],
-    'edusport-connect': ['contact', 'admin-notification'],
     'guardia-crise': ['verify-email', 'reset-password'],
     'club-quisine': ['contact', 'contact-sent'],
     valoria: ['verify-email'],
